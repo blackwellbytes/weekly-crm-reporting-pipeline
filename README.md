@@ -6,7 +6,7 @@ Turn raw CRM data into a polished, executive-ready PDF every week — fully auto
 **Problem Solved**: Manual reporting, errors, and unreliable metrics        
 **Outcome**: Trusted weekly insights delivered automatically, with zero manual work 
 
-![PDF Report](output/images/pdf-report.png)
+![PDF Report](images/pdf-report.png)
 
 *Built with synthetic data for demonstration purposes. No real client data is included.*
 
@@ -36,7 +36,7 @@ Designed to fail safely, surface data issues early, and deliver consistent, trus
 
 The pipeline follows a fault-tolerant, production-inspired processing flow:
 
-![Pipeline Flow](output/images/flow-diagram.png =625x575)      
+![Pipeline Flow](images/flow-diagram.png =625x575)      
 
 Internally, the workflow follows a medallion-style data architecture:
 
