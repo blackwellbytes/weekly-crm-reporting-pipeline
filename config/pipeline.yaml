@@ -1,0 +1,12 @@
+pipeline:
+  name: weekly_crm_reporting_pipeline
+  schedule:
+    day: Monday
+    time: "07:00"
+
+data:
+  warehouse_path: warehouse/analytics.db
+
+reporting:
+  image_dir: output/images
+  file_name: output/reports/weekly_grooming_digest_{week_start}.pdf
