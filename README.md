@@ -36,7 +36,7 @@ Designed to fail safely, surface data issues early, and deliver consistent, trus
 
 The pipeline follows a fault-tolerant, production-inspired processing flow:
 
-![Pipeline Flow](images/flow-diagram.png =625x575)      
+![Pipeline Flow](images/flow-diagram.png=625x575)      
 
 Internally, the workflow follows a medallion-style data architecture:
 
